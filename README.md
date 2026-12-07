@@ -13,7 +13,7 @@ an empty voice channel, eagerly waiting for you to keep them company.
 
 ## Required Software
 
-- Python 3.13 or major
+- Python 3.13 or higher
 
 ## Setup and Launch
 
